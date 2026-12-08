@@ -1,0 +1,766 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>HobbyHub | Discover Your Passion</title>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <header class="navbar">
+
+    <a href="#" class="logo">
+      <span>Hobby</span>Hub
+    </a>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#blog">Blog</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+      <button id="darkModeBtn" class="icon-btn">
+        🌙
+      </button>
+
+      <button id="menuBtn" class="menu-btn">
+        ☰
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">
+        WELCOME TO HOBBYHUB
+      </p>
+
+      <h1>
+        Discover a hobby
+        <span>you love.</span>
+      </h1>
+
+      <p class="hero-text">
+        Explore inspiring hobbies, learn new skills and find
+        something exciting to do in your free time.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#hobbies" class="primary-btn">
+          Explore hobbies →
+        </a>
+
+        <a href="#blog" class="secondary-btn">
+          Read our blog
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85"
+        alt="Person writing in a notebook"
+      >
+
+      <div class="floating-card">
+        <span>✨</span>
+        <div>
+          <strong>Make time for yourself</strong>
+          <small>One hobby can change your day.</small>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= HOBBIES ================= -->
+
+  <section class="hobbies-section" id="hobbies">
+
+    <div class="section-heading">
+
+      <div>
+        <p class="eyebrow">FIND YOUR INTEREST</p>
+
+        <h2>
+          Popular hobbies
+        </h2>
+      </div>
+
+      <p>
+        From creative activities to outdoor adventures,
+        there is something for everyone.
+      </p>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="tools">
+
+      <div class="search-box">
+        <span>🔎</span>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search hobbies..."
+        >
+      </div>
+
+
+      <div class="filters">
+
+        <button class="filter active" data-category="all">
+          All
+        </button>
+
+        <button class="filter" data-category="creative">
+          Creative
+        </button>
+
+        <button class="filter" data-category="outdoor">
+          Outdoor
+        </button>
+
+        <button class="filter" data-category="fitness">
+          Fitness
+        </button>
+
+        <button class="filter" data-category="learning">
+          Learning
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- HOBBY GRID -->
+
+    <div class="hobby-grid" id="hobbyGrid">
+
+
+      <!-- PHOTOGRAPHY -->
+
+      <article
+        class="hobby-card"
+        data-category="creative"
+        data-title="Photography"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=85"
+            alt="Camera for photography"
+          >
+
+          <span class="category-tag">
+            Creative
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">📷</p>
+
+          <h3>
+            Photography
+          </h3>
+
+          <p>
+            Capture beautiful moments and tell stories
+            through your camera.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Photography"
+            data-description="Photography is a wonderful hobby for exploring creativity. You can photograph nature, people, buildings, food or everyday moments."
+            data-image="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- COOKING -->
+
+      <article
+        class="hobby-card"
+        data-category="creative"
+        data-title="Cooking"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=85"
+            alt="Cooking food"
+          >
+
+          <span class="category-tag">
+            Creative
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🍳</p>
+
+          <h3>
+            Cooking
+          </h3>
+
+          <p>
+            Experiment with recipes and create delicious
+            meals for yourself and others.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Cooking"
+            data-description="Cooking is a practical and creative hobby. Try new recipes, learn different techniques and discover foods from different cultures."
+            data-image="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- HIKING -->
+
+      <article
+        class="hobby-card"
+        data-category="outdoor"
+        data-title="Hiking"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=85"
+            alt="Person hiking in the mountains"
+          >
+
+          <span class="category-tag">
+            Outdoor
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🥾</p>
+
+          <h3>
+            Hiking
+          </h3>
+
+          <p>
+            Explore trails, enjoy nature and discover
+            beautiful outdoor places.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Hiking"
+            data-description="Hiking is a great way to explore nature. Start with an easy local trail and gradually discover longer routes."
+            data-image="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- CYCLING -->
+
+      <article
+        class="hobby-card"
+        data-category="fitness"
+        data-title="Cycling"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=800&q=85"
+            alt="Cyclist outdoors"
+          >
+
+          <span class="category-tag">
+            Fitness
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🚲</p>
+
+          <h3>
+            Cycling
+          </h3>
+
+          <p>
+            Ride through your neighborhood, countryside
+            or local cycling trails.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Cycling"
+            data-description="Cycling can be both relaxing and adventurous. It is an enjoyable way to explore your surroundings and spend time outdoors."
+            data-image="https://images.unsplash.com/photo-1541625602330-2277a4c46182?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PAINTING -->
+
+      <article
+        class="hobby-card"
+        data-category="creative"
+        data-title="Painting"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=800&q=85"
+            alt="Painting supplies"
+          >
+
+          <span class="category-tag">
+            Creative
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🎨</p>
+
+          <h3>
+            Painting
+          </h3>
+
+          <p>
+            Turn your ideas into art using colours,
+            brushes and your imagination.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Painting"
+            data-description="Painting gives you a chance to experiment with colour and creativity. Try watercolour, acrylics or other beginner-friendly materials."
+            data-image="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- READING -->
+
+      <article
+        class="hobby-card"
+        data-category="learning"
+        data-title="Reading"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=85"
+            alt="Books on a table"
+          >
+
+          <span class="category-tag">
+            Learning
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">📚</p>
+
+          <h3>
+            Reading
+          </h3>
+
+          <p>
+            Discover new ideas, stories and knowledge
+            through books.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Reading"
+            data-description="Reading can take you into new worlds and introduce you to new ideas. Choose subjects that genuinely interest you."
+            data-image="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- GARDENING -->
+
+      <article
+        class="hobby-card"
+        data-category="outdoor"
+        data-title="Gardening"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=85"
+            alt="Gardening plants"
+          >
+
+          <span class="category-tag">
+            Outdoor
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🌱</p>
+
+          <h3>
+            Gardening
+          </h3>
+
+          <p>
+            Grow flowers, vegetables and plants while
+            spending time outdoors.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Gardening"
+            data-description="Gardening is a hands-on hobby. You can start with a few plants in containers and learn as your garden grows."
+            data-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- MUSIC -->
+
+      <article
+        class="hobby-card"
+        data-category="learning"
+        data-title="Music"
+      >
+
+        <div class="card-image">
+
+          <img
+            src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=85"
+            alt="Person playing guitar"
+          >
+
+          <span class="category-tag">
+            Learning
+          </span>
+
+        </div>
+
+        <div class="card-content">
+
+          <p class="card-icon">🎸</p>
+
+          <h3>
+            Music
+          </h3>
+
+          <p>
+            Learn an instrument, practice singing or
+            explore music production.
+          </p>
+
+          <button
+            class="read-btn"
+            data-title="Music"
+            data-description="Music is a creative hobby with many paths. You can learn an instrument, sing, compose or explore digital music."
+            data-image="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1000&q=85"
+          >
+            Read more →
+          </button>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <p id="noResults" class="no-results">
+      No hobbies found. Try another search.
+    </p>
+
+  </section>
+
+
+  <!-- ================= FEATURED BLOG ================= -->
+
+  <section class="featured" id="blog">
+
+    <div class="featured-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=85"
+        alt="Friends enjoying an outdoor activity"
+      >
+
+    </div>
+
+
+    <div class="featured-content">
+
+      <p class="eyebrow">
+        FEATURED BLOG
+      </p>
+
+      <h2>
+        Why having a hobby can make your free time more meaningful
+      </h2>
+
+      <p>
+        A hobby does not have to be complicated. It can be
+        something simple that helps you explore your creativity,
+        learn a skill or enjoy time away from your everyday routine.
+      </p>
+
+      <p>
+        The best hobby is one that you genuinely enjoy.
+        Start small, experiment with different activities,
+        and give yourself permission to be a beginner.
+      </p>
+
+      <button class="primary-btn" id="featuredBtn">
+        Continue reading →
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= ABOUT ================= -->
+
+  <section class="about" id="about">
+
+    <div class="about-content">
+
+      <p class="eyebrow">
+        ABOUT HOBBYHUB
+      </p>
+
+      <h2>
+        Your free time can become your favourite time.
+      </h2>
+
+      <p>
+        HobbyHub is a simple blog created to help people
+        discover activities they can enjoy, learn and share.
+      </p>
+
+    </div>
+
+
+    <div class="about-stats">
+
+      <div>
+        <strong>8+</strong>
+        <span>Hobbies</span>
+      </div>
+
+      <div>
+        <strong>4</strong>
+        <span>Categories</span>
+      </div>
+
+      <div>
+        <strong>∞</strong>
+        <span>Possibilities</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= NEWSLETTER ================= -->
+
+  <section class="newsletter" id="contact">
+
+    <div>
+
+      <p class="eyebrow">
+        STAY INSPIRED
+      </p>
+
+      <h2>
+        Get hobby ideas in your inbox.
+      </h2>
+
+      <p>
+        Subscribe for new hobby articles and creative ideas.
+      </p>
+
+    </div>
+
+
+    <form id="newsletterForm">
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Your email address"
+        required
+      >
+
+      <button type="submit">
+        Subscribe
+      </button>
+
+    </form>
+
+
+    <p
+      id="subscribeMessage"
+      class="subscribe-message">
+    </p>
+
+  </section>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    <div class="footer-logo">
+      Hobby<span>Hub</span>
+    </div>
+
+    <p>
+      Explore · Create · Learn · Enjoy
+    </p>
+
+    <p>
+      © 2026 HobbyHub
+    </p>
+
+  </footer>
+
+
+  <!-- ================= READ MORE MODAL ================= -->
+
+  <div
+    class="modal"
+    id="hobbyModal">
+
+    <div class="modal-content">
+
+      <button
+        class="close-modal"
+        id="closeModal">
+        ×
+      </button>
+
+      <img
+        id="modalImage"
+        src=""
+        alt=""
+      >
+
+      <div class="modal-text">
+
+        <p class="eyebrow">
+          HOBBY GUIDE
+        </p>
+
+        <h2 id="modalTitle">
+          Hobby
+        </h2>
+
+        <p id="modalDescription">
+          Description
+        </p>
+
+        <button
+          class="primary-btn"
+          id="modalCloseButton">
+          Close
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>
+```
